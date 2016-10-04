@@ -140,5 +140,4 @@ However, there is a confusing folder naming convention inside a Vagrant VM you s
       - Files should appear in your Windows folder that contains the .VagrantFile (`C:\Users\$USERNAME\vms\ubuntu` in this example)
 
 ### Way Ahead
-1. Please read the Vagrant 202 tutorial if you want more specifics on configuring your VM.
-2. Vagrant has [excellent documentation](https://www.vagrantup.com/docs/)
+1. Vagrant has [excellent documentation](https://www.vagrantup.com/docs/)
