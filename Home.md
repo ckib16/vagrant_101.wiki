@@ -1,8 +1,4 @@
-Welcome to the vagrant_101 wiki!
-
-# ***In Revision***
-
-### Vagrant POC: Chris Kibble (@ckibble)
+## Welcome to the vagrant_101 wiki!
 
 ### Why Vagrant?
 Vagrant is an excellent Virtual Machine (VM) manager. We will use it to create and manage a Ruby on Rails environment using a Linux VM. This Linux VM will run inside of the VirtualBox app.
